@@ -229,7 +229,7 @@ nav .logo:hover {
 }
 
 h1 {
-    font-size: clamp(2.5rem, 6.6vw, 5.4rem);
+    font-size: clamp(2.5rem, 6.6vw, 4.5rem);
     font-weight: 800
 }
 
@@ -894,7 +894,7 @@ dialog .mock {
 
 .cta h2 {
     font-size: clamp(2.2rem, 6vw, 4.6rem);
-    max-width: 12ch
+    max-width: 25ch
 }
 
 .cta p {
